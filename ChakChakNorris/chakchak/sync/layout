@@ -1,0 +1,80 @@
+{"Capability":"app-shell","What":"Запуск приложения со splash-анимацией, внедрением сервисов в окружение и переключением между экраном входа и вкладками кондитерской."}
+{"Capability":"auth","What":"Вход гостя по почте и паролю, восстановление пароля и сессия, без которой остальные экраны недоступны."}
+{"Capability":"menu","What":"Просмотр каталога выпечки с фильтром по категориям, карточкой изделия и его фотографией."}
+{"Capability":"favorite","What":"Просмотр отзывов на изделие и отправка нового отзыва с оценкой и текстом."}
+{"Capability":"cart","What":"Наполнение корзины, изменение количества позиций и простое оформление заказа."}
+{"Capability":"profile","What":"Экран профиля гостя: данные аккаунта, сведения о кондитерской и выход из сессии."}
+{"Capability":"UI","What":"Визуальный язык ChakChak — токены, типографика со шрифтами, hive-мотив и переиспользуемые UI-компоненты для всех экранов.\n\nВыбор языка интерфейса (русский или английский) с сохранением и перестройкой всего дерева экранов."}
+{"Path":"ChakChakNoris.swiftpm/.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/FontResources/FontBundle.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Medium.ttf","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/FontResources/Fonts/Inter-OFL.txt","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Regular.ttf","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Medium.ttf","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-OFL.txt","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Regular.ttf","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/Package.swift","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/PhotoBundle.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/baursak.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/belesh.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/bliny.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/chak-chak.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/echpochmak.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/gubadia.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/kosh-tele.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/kulebyaka.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/kurnik.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/kystyby.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/medovik.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/napoleon.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/peremyach.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/pirozhki.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/ptichye-moloko.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/rasstegai.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/sochnik.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/syrniki.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/talkysh-kalyeve.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/tula-pryanik.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/PhotoResources/Photos/vatrushka.jpg","Place":"out-of-scope"}
+{"Path":"ChakChakNoris.swiftpm/Sources/App/ChakChakNorisApp.swift","Place":"app-shell"}
+{"Path":"ChakChakNoris.swiftpm/Sources/App/RootView.swift","Place":"app-shell"}
+{"Path":"ChakChakNoris.swiftpm/Sources/App/SplashView.swift","Place":"app-shell"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Chip.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Hexagon.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/HiveCluster.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/LanguagePicker.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/PastryPhoto.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/RatingStars.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Components/StatusText.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Tokens.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/DesignSystem/Typography.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift","Place":"auth"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Auth/LoginView.swift","Place":"auth"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift","Place":"auth"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Cart/CartView.swift","Place":"cart"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Cart/CheckoutView.swift","Place":"cart"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Cart/QuantityStepper.swift","Place":"cart"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Menu/CategoryBar.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Menu/MenuView.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Menu/PastryCard.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Menu/PastryDetailView.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Profile/ProfileView.swift","Place":"profile"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Features/Reviews/ReviewsView.swift","Place":"favorite"}
+{"Path":"ChakChakNoris.swiftpm/Sources/MockData/MockMenu.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift","Place":"UI"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Models/Order.swift","Place":"cart"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Models/Pastry.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Models/Review.swift","Place":"favorite"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Models/User.swift","Place":"auth"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Services/AuthService.swift","Place":"auth"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Services/Cart.swift","Place":"cart"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Services/MenuStore.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Sources/Services/ReviewService.swift","Place":"favorite"}
+{"Path":"ChakChakNoris.swiftpm/Tests/AuthServiceTests.swift","Place":"auth"}
+{"Path":"ChakChakNoris.swiftpm/Tests/CartTests.swift","Place":"cart"}
+{"Path":"ChakChakNoris.swiftpm/Tests/MenuStoreTests.swift","Place":"menu"}
+{"Path":"ChakChakNoris.swiftpm/Tests/ReviewServiceTests.swift","Place":"favorite"}
+{"Path":"README.md","Place":"out-of-scope"}
