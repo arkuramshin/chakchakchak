@@ -8,4 +8,4 @@ Download the Mac Silicon `.zip` from Releases and unpack it. Drag `ChakChak.app`
 
 ## Example
 
-`ChakChakNorris/` is an example: a tiny empty app with its `chakchak/` and `openspec/` folders as ChakChak leaves them.
+`ChakChakNorris/` is an example: a tiny app (`ChakChakNoris.swiftpm`, Swift Playgrounds app source) with its `chakchak/` and `openspec/` folders as ChakChak leaves them.
