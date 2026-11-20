@@ -1,0 +1,20 @@
+{
+  "workset": "092c00333d51a43b1e6e6b8cf52a3b25",
+  "unit": "chakchak-noris/sign-in",
+  "documents": [
+    {
+      "path": "openspec/specs/chakchak-noris/sign-in/spec.md",
+      "sum": "0ebb6a4768870ff166f2d57948c52422c4496040d60a25a18809fa1629f91f14"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "openspec/specs/chakchak-noris/sign-in/trace.jsonl",
+      "sum": "c95bd2203e0a5210c5164dd5971d36ebbe94fb14b4d0bca231692e3b06374a6a"
+    }
+  ],
+  "inputFingerprint": "08811e8e1dc4fe63915deb87f90e419242983a9894bcade111c8d96f4fb82bf4",
+  "documentFingerprint": "8e282bd5b61a20503cac1f0275c2cba1961af0a2a1a35a2789649a0097a11658",
+  "evidenceFingerprint": "dff59f27003bf157953365e9cc38c5f0a17a7128d7d6646e5f4fff5352c36b44",
+  "rewritten": true
+}

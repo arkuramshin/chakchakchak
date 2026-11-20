@@ -1,0 +1,108 @@
+{
+  "workset": "57f7803b58523b2e4ee8484f8bd1c84c",
+  "unit": "chakchak-noris/interface-helpers",
+  "documents": [
+    {
+      "path": "openspec/specs/chakchak-noris/interface-helpers/spec.md",
+      "sum": "886be026a2d5230e79453392822837de2c6ea69078acbe9e43b0c5bb64e7da42"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "openspec/specs/chakchak-noris/interface-helpers/trace.jsonl",
+      "sum": "cae374374d04252dbac575fd8632fe111ca1a7e23d64e69ee44da6774f4a810b"
+    }
+  ],
+  "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+  "documentFingerprint": "d36e0865f3c2235bdd280d76f14a907e6637be6d84027b08caba8995bb3c6b6a",
+  "evidenceFingerprint": "a3ccfbb4924fc34ce666d961591cbeb0f8683c53b1eda70c3949d5d488c3890e",
+  "verified": true,
+  "findings": [],
+  "noBehavior": [
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/FontResources/FontBundle.swift"
+      },
+      "reason": "Файл предоставляет доступ к пакету ресурсов шрифтов; самостоятельного поведения интерфейса не содержит.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Medium.ttf"
+      },
+      "reason": "Файл содержит данные шрифта, а не самостоятельную логику приложения.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-OFL.txt"
+      },
+      "reason": "Файл содержит текст лицензии шрифта, а не поведение приложения.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Regular.ttf"
+      },
+      "reason": "Файл содержит данные шрифта, а не самостоятельную логику приложения.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Medium.ttf"
+      },
+      "reason": "Файл содержит данные шрифта, а не самостоятельную логику приложения.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-OFL.txt"
+      },
+      "reason": "Файл содержит текст лицензии шрифта, а не поведение приложения.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Regular.ttf"
+      },
+      "reason": "Файл содержит данные шрифта, а не самостоятельную логику приложения.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Hexagon.swift"
+      },
+      "reason": "Файл задаёт геометрию и оформление ячейки сот, используемой общей декоративной группой; самостоятельного пользовательского сценария не содержит.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Tokens.swift"
+      },
+      "reason": "Файл определяет константы оформления, размеры и вспомогательное преобразование цвета; самостоятельного пользовательского сценария не содержит.",
+      "verifyingUnit": "chakchak-noris/interface-helpers",
+      "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+      "verified": true
+    }
+  ],
+  "notDescribed": {
+    "bodies": 13,
+    "files": 2
+  }
+}

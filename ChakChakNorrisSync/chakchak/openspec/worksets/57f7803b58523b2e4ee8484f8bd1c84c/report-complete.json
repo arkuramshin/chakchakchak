@@ -1,0 +1,442 @@
+{
+  "candidate": "6ab0cec0aa77c9cc661a5d04438d1e723232d1491e4d30226e0f8ab03a7976d4",
+  "snapshot": [
+    {
+      "path": "ChakChakNoris.swiftpm/FontResources/FontBundle.swift",
+      "sum": "02ff8f546e50e5f6d3966b73874fae811a70bd641ddeade5b13a1d0753e92ec0",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Medium.ttf",
+      "sum": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-OFL.txt",
+      "sum": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Regular.ttf",
+      "sum": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Medium.ttf",
+      "sum": "31c92d01a8a08528b718a43addf0ad3df0af2ca4b7b3290a452f70f358e14d3d",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-OFL.txt",
+      "sum": "30f0c136e3c88e422d0791acd97238870f9054a9729bc34cf2ff0d4ed8cac4ad",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Regular.ttf",
+      "sum": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Package.swift",
+      "sum": "5b5385f45f8e5a6658a9f9c43f5a2d24857b288f3d0b89cffc91632a9a44ce53",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/App/ChakChakNorisApp.swift",
+      "sum": "f22077df5f8cd5cd054cc484ecb42d4cd8ef8776df090d49230c4f7c19c7319e",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/App/RootView.swift",
+      "sum": "47789a60da9716a67fa5e760878439c946c3a26f357416687e7f1505e4a2fad6",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/App/SplashView.swift",
+      "sum": "1eeea6f7e8fcecd816f22faa1029dd55f13a97b8b8141a764b7615da36fdc65c",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Chip.swift",
+      "sum": "e709e9b6706e1f1eba5a4702ff1a6c3e024b4ea91084422f09af185c52a2cf63",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift",
+      "sum": "ae1c3641308a80956898ec51af5bb9a23879dedcc8eeeea1cd3cf3a9a12c3fff",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift",
+      "sum": "d8c74bef2f588baa60436529b1be5ef6343f13354d2d9c8889cb47e08815eb15",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Hexagon.swift",
+      "sum": "78ff3a84c4596dc249fd04c291a501e131d7c99922bf6f93d5d7e4f741f48f48",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/HiveCluster.swift",
+      "sum": "01cb55b698ef13f30c3939f3041a477e6bafe67ad47634c4ca98789aa3e15615",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/LanguagePicker.swift",
+      "sum": "6df7d1194b56f686b6fe386b0ab779739c5fba459301dfcbdbb158287934db5c",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift",
+      "sum": "a88b293d776011d8610eef1a5b975ba2426ad7788fce34c7b67b6852979c7564",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/PastryPhoto.swift",
+      "sum": "18cc30755a27fc9430fb8e8cafe986c2afb6747c93dfd72187606822d0d1ed05",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/RatingStars.swift",
+      "sum": "53a8d03a9672358da7bba63742eb68dc87a2ba3ba71231350572c9e1391220d1",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/StatusText.swift",
+      "sum": "9688ab90071bbe896df6b98b57aa777a555796ee838393b3f908cce1a5d90fa0",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Tokens.swift",
+      "sum": "5c15ad2f72f5ddaebd40ce49c4fe26ef77fb047fce3b1cd10b99971464c9545c",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Typography.swift",
+      "sum": "30764177e64e1a24402c399515200aaa1c82d9e25b43a9f39819eec4d0742e36",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift",
+      "sum": "1fbc7a56fc9092c17bdc2ec827af5821c02f2d2ea2b70fbc59daad68d2aec173",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Auth/LoginView.swift",
+      "sum": "e5d6e627c6fec791a399e72a828c9e10f4f587ea0c1f338acacc38276e87fd81",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift",
+      "sum": "eebb5b4b04bdf2c8abbafc3e4a4919dfb38e786acf988404454bb86a6c2782f1",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Cart/CartView.swift",
+      "sum": "824fabfc5026bb348ee784e339463fe1b8ddfd5fdcd54fa89e45708175a7af80",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Cart/CheckoutView.swift",
+      "sum": "bfb5f2993f792104908a4d9f4dcd89cfbd9889601043a014e605989fa146d597",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Cart/QuantityStepper.swift",
+      "sum": "a1c46ae1c4f008ea696c84b11aa30049dce705650840d0b8d2fd8b498d0b24a4",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Menu/CategoryBar.swift",
+      "sum": "e8fc4ffebb44c1c884def92a3a29b86d24b9c81963ea5b90976f74f3a7326790",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Menu/MenuView.swift",
+      "sum": "1331c085ddf5361b92eafb45dccbac29bbcd4c70cb0f285ac21aaae31b1d8638",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Menu/PastryCard.swift",
+      "sum": "1dfe951b0269630e5524d3577b8b5d29e5182aa3ff0f61afd15b8fd511a7de73",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Menu/PastryDetailView.swift",
+      "sum": "3ed3178812c67c116d5d6dea5536f4e2770c7adb5a544173892f23f6e06c1a25",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Profile/ProfileView.swift",
+      "sum": "7146555f748d6d1b5e60d831064001ab36620e000169560daad72a84e98634af",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Features/Reviews/ReviewsView.swift",
+      "sum": "713c6a40127731df27f58dd3fd39b7530aca320e63b99eb7de923cf724c1d67a",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/MockData/MockMenu.swift",
+      "sum": "ef8cd981e3fe97317bdb254721fcd02ace991e8f7f5bdc0962b95fe15cd2b521",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift",
+      "sum": "da88d4bbb9c0b7d972d0ba0d1c6027a2ce992580f12e3c27063b034605399409",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Models/Order.swift",
+      "sum": "4149185f180e5a470b33121aac60a287334c59ab49d8c4a0281484ed60976e28",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Models/Pastry.swift",
+      "sum": "14a2fcecb924821fdde5fa0ff4f3b32807fa18ca0a7e18f28fa47fa221c33a1f",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Models/Review.swift",
+      "sum": "45bfb6c16c76258b6cd237dc376ba40fb44cf2234b452b22c7e7aaf50964fa07",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Models/User.swift",
+      "sum": "437588670266e8f53ea3c428031facb6f140c0ad84fd03b538736b5eb403900a",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift",
+      "sum": "02cc9e93928e4612a20b992b4a8d88964a85dbf38026134ac4dfe4a31b438a46",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Services/Cart.swift",
+      "sum": "c3bc3969f7091c2b6750356dc7f48875c24a83783301e5296bbb91bb536a5136",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Services/MenuStore.swift",
+      "sum": "21a572efa60a381c8f0bd48122b3d61393c0fd63bb0aa5c771472183bdb2a653",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Sources/Services/ReviewService.swift",
+      "sum": "21d2eceac96dd0a40b5f0f8822b44965bea7a3bcb97b22d7e96e9ef602407dee",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Tests/AuthServiceTests.swift",
+      "sum": "ff991bac7d35f2068cf8823ba39bacdf33abd70072945dffffc051e4c33b76ed",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Tests/CartTests.swift",
+      "sum": "18373046af017641521a889795ce69a02cafc487c460e512ce36bcf00e73c089",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Tests/MenuStoreTests.swift",
+      "sum": "97d7f57b8ff7d1060502568fc820021717bf0ca070a455b7e04462620324a7a1",
+      "found": true
+    },
+    {
+      "path": "ChakChakNoris.swiftpm/Tests/ReviewServiceTests.swift",
+      "sum": "72affb6bf242b676b6403b047295ab31927f2909e195a469d1f11e38d37318be",
+      "found": true
+    },
+    {
+      "path": "README.md",
+      "sum": "4351880a1d87fd6590e8ba448a5562e6298bf78766243fe8abb3f101050efe2c",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/language-guides/go.md",
+      "sum": "0c41f63a93f6b061a0f3a39eccf6943d354ee236a7a285f790d0741f73ffd500",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/language-guides/java.md",
+      "sum": "ccb27d8f800c1b08a0ebe4c8deacee3e99bd5c618886ba546415b72b3b6631b8",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/language-guides/javascript.md",
+      "sum": "4d3e5dc0410f36607e749ec2aa8de1d0e9e820d6ca24308d13cbbe0ae9fcba28",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/language-guides/kotlin.md",
+      "sum": "c21d749b80b7efd73dcea051808a34e6c0ccbb7352b0c4d3297bbad60bdefef8",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/language-guides/objc.md",
+      "sum": "a13b9c85eec93c0f1e677ccfe9f5393b8b6719d307df2e203391c16091fc121e",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/language-guides/python.md",
+      "sum": "4f47fcce7db3153b37146161b756f0b2f168c67217b8cc7fbd3509b7f68e9b62",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/language-guides/swift.md",
+      "sum": "e5759aa40e5861d4713cd6e1fe56cf6c0e3ec60a80467f3bcc94d9d200db9dcd",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/layout",
+      "sum": "319eb957d8c6a3a601ef7dff109b50701f07cc5ede298f52346764dc2080981a",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/map",
+      "sum": "1b6bc3afaa691cc2c75dad1babe3e33554005fd54805fc6cb5f1f12705f1ba43",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/scope",
+      "sum": "abb0d9a73db06c5f07b15311e9118e856104e5c15e03ceb92621f1660135bc14",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/coverage",
+      "sum": "67ac86c91b3409cb8360227be7a723da9db545d1a3fa596a5ec7ca8f2a3b0a9a",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/links.json",
+      "sum": "fe4560f4b03a2e91572a3478dcc006f59936ddff57e3da0db78c53f86f9cb6c8",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/results/chakchak-noris/cart-and-checkout.json",
+      "sum": "f2c43f284fe9e95c72fe269a4da90ce792ad613870a39689f04120a55b70ab56",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/results/chakchak-noris/interface-helpers.json",
+      "sum": "597a546ce648a7c6e3b6d3c09e7bffe5b9630cb4fcb2d40b00c1099f0fdc5d7c",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/results/chakchak-noris/language-selection.json",
+      "sum": "91bacda3b09d8918300b19e497aba89a5a50d80358f9a3fec25a434d709f674c",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/results/chakchak-noris/menu.json",
+      "sum": "aa22cfb0d9e73aad685c0f3ca06dbd709cc81e28de02d7a3927118ab40fadd83",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/results/chakchak-noris/pastry-reviews.json",
+      "sum": "0400001f983d8c6028981de70e84a99cb75910a709d067bc6015cdc778857145",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/results/chakchak-noris/sign-in.json",
+      "sum": "4015f82df696625e30b228dcd54585f19aafc3a6cd697927d45c5d0f9332597a",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/worksets/57f7803b58523b2e4ee8484f8bd1c84c/retirement.json",
+      "sum": "398a544c48e42cca6cc9c520c770542a195f4301d5cc0ca6e7b0cba92781d074",
+      "found": true
+    },
+    {
+      "path": "openspec/config.yaml",
+      "sum": "4922fe68337497b082b286430e0f891cf60a1433dd377d85ca7e5fb4150fe554",
+      "found": true
+    },
+    {
+      "path": "openspec/spec-format.md",
+      "sum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/cart-and-checkout/spec.md",
+      "sum": "d73923a42450a678eac7f124bc7b8151bbe6ca04a96f1275969715876f27d0bb",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/cart-and-checkout/trace.jsonl",
+      "sum": "83b3389c5c7de5fcaf12c70271c4a27b03dbf86d3eadef09878586f1327b3796",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/interface-helpers/spec.md",
+      "sum": "886be026a2d5230e79453392822837de2c6ea69078acbe9e43b0c5bb64e7da42",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/interface-helpers/trace.jsonl",
+      "sum": "cae374374d04252dbac575fd8632fe111ca1a7e23d64e69ee44da6774f4a810b",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/language-selection/spec.md",
+      "sum": "2f2601e92638e838dba4a36927e7974f7b7a555bdde8caee0f53aa2de046ea17",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/language-selection/trace.jsonl",
+      "sum": "b67223f903c9070db23a1bb41c53bdd2804f9b498f85d52f3b0f3f51a2403557",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/menu/spec.md",
+      "sum": "ca394f609d56fc7c43c02b375f329fb6dd809c63ae38b886082ea834e9e01ec4",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/menu/trace.jsonl",
+      "sum": "922d02a0dc9b434b6c9d192a349fc1860a45e246d1bec91659bf53da0e7ab539",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/pastry-reviews/spec.md",
+      "sum": "fa977653e5b71ee2c09fe3ad742f22901c44b383463ce91346f683114129f7c5",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/pastry-reviews/trace.jsonl",
+      "sum": "c08f09f093d13d5b2eb36841235952de55acce890a2125f7bb167928a9e0d9ce",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/sign-in/spec.md",
+      "sum": "477f85986744b107676eb7d48e1f1845e6930ff403d60382e9ed52ac4c484700",
+      "found": true
+    },
+    {
+      "path": "openspec/specs/chakchak-noris/sign-in/trace.jsonl",
+      "sum": "d6645d99c57f1ab83994e32691c5495efc8f9b54697bd9fd67eef9d1dacd7e84",
+      "found": true
+    },
+    {
+      "path": "chakchak/openspec/published",
+      "sum": "6634e7008d365eaad13458555777fa7f8806b7be6e29643f260705025dd77c68",
+      "found": true
+    }
+  ],
+  "report": {
+    "workset": "57f7803b58523b2e4ee8484f8bd1c84c",
+    "candidate": "6ab0cec0aa77c9cc661a5d04438d1e723232d1491e4d30226e0f8ab03a7976d4",
+    "language": "Русский",
+    "written": [
+      "chakchak-noris/cart-and-checkout",
+      "chakchak-noris/interface-helpers",
+      "chakchak-noris/language-selection",
+      "chakchak-noris/menu",
+      "chakchak-noris/pastry-reviews",
+      "chakchak-noris/sign-in"
+    ],
+    "reused": [],
+    "retiredUnits": [],
+    "retiredProducts": [],
+    "debt": []
+  }
+}

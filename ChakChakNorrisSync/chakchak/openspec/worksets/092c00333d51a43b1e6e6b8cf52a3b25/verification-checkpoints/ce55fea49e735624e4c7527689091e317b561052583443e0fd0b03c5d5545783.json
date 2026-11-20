@@ -1,0 +1,29 @@
+{
+  "dispatch": "8732ed5afe61c840c27bf34265c62e6cb519fa27cf8a251114b9606b3623856e",
+  "document": "4995c87b65f3e340ec60b0120c378a75872cad120985ec5ae501e1b3ca394992",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [
+      {
+        "id": "mock-checkout",
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Services/Cart.swift",
+          "declaration": "class_declaration:Cart/function_declaration:checkout(_:OrderContact)"
+        },
+        "kind": "missing",
+        "reason": "В подтверждении заказа не указано, что оформление выполняется локальной имитацией без отправки заказа во внешнюю службу и по умолчанию ожидает 700 мс."
+      }
+    ],
+    "noBehavior": [],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/Sources/Features/Cart/CartView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Cart/CheckoutView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Cart/QuantityStepper.swift",
+      "ChakChakNoris.swiftpm/Sources/Models/Order.swift",
+      "ChakChakNoris.swiftpm/Sources/Services/Cart.swift",
+      "ChakChakNoris.swiftpm/Tests/CartTests.swift"
+    ],
+    "remaining": "Проверка прочитанных источников и сценариев завершена; требуется итоговая фиксация независимой проверки."
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "input": "d288a616bea851dee01ca93d4fdde2f4611fbf2af461a3f251b7ca42219863f0",
+  "began": "9c7a3bcb7d5bc26bed1f3e42e6dac70e3de759d6ae3621f1bcc2c4f2a81e5090",
+  "parts": [
+    1,
+    2
+  ],
+  "session": 2,
+  "cites": [
+    {
+      "text": "#### Scenario: Выбранный элемент",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Chip.swift#Chip"
+      ]
+    },
+    {
+      "text": "#### Scenario: Нажатие элемента выбора",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Chip.swift#Chip"
+      ]
+    },
+    {
+      "text": "#### Scenario: Оформление обычной кнопки по умолчанию",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift#DSButton"
+      ]
+    },
+    {
+      "text": "#### Scenario: Оформление кнопки со значком по умолчанию",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift#DSIconButton"
+      ]
+    },
+    {
+      "text": "#### Scenario: Оформление варианта outline",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift#DSButtonVariant"
+      ]
+    },
+    {
+      "text": "#### Scenario: Оформление варианта default",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift#DSButtonVariant"
+      ]
+    },
+    {
+      "text": "#### Scenario: Оформление варианта destructive",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift#DSButtonVariant"
+      ]
+    },
+    {
+      "text": "#### Scenario: Обычное нажатие кнопки",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift#DSButton"
+      ]
+    },
+    {
+      "text": "#### Scenario: Кнопка занята",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift#DSButton"
+      ]
+    },
+    {
+      "text": "#### Scenario: Доступность кнопки со значком",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift#DSIconButton"
+      ]
+    },
+    {
+      "text": "#### Scenario: Оформление содержимого карточкой",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift#dsCard"
+      ]
+    },
+    {
+      "text": "#### Scenario: Обычное поле",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift#DSTextField"
+      ]
+    },
+    {
+      "text": "#### Scenario: Поле электронной почты",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift#DSTextField"
+      ]
+    },
+    {
+      "text": "#### Scenario: Поле пароля",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift#DSTextField"
+      ]
+    },
+    {
+      "text": "#### Scenario: Поле нового пароля",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift#DSTextField"
+      ]
+    },
+    {
+      "text": "#### Scenario: Поле кода",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift#DSTextField"
+      ]
+    },
+    {
+      "text": "#### Scenario: Поле телефона",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift#DSTextField"
+      ]
+    },
+    {
+      "text": "#### Scenario: Многострочный ввод",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift#DSTextArea"
+      ]
+    },
+    {
+      "text": "#### Scenario: Появление группы сот",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/HiveCluster.swift#HiveCluster"
+      ]
+    },
+    {
+      "text": "#### Scenario: Появление сот при уменьшении движения",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/HiveCluster.swift#HiveCluster"
+      ]
+    },
+    {
+      "text": "#### Scenario: Заголовок раздела",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift#SectionTitle"
+      ]
+    },
+    {
+      "text": "#### Scenario: Заголовок навигации",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift#dsNavigationTitle"
+      ]
+    },
+    {
+      "text": "#### Scenario: Загрузка",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift#LoadingView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Пустое состояние",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift#EmptyState"
+      ]
+    },
+    {
+      "text": "#### Scenario: Сообщение о состоянии",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/StatusText.swift#StatusText"
+      ]
+    },
+    {
+      "text": "#### Scenario: Фотография найдена",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/PastryPhoto.swift#PastryPhoto"
+      ]
+    },
+    {
+      "text": "#### Scenario: Фотография отсутствует или не загружается",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/PastryPhoto.swift#PastryPhoto"
+      ]
+    },
+    {
+      "text": "#### Scenario: Регистрация шрифтов",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Typography.swift#Typography"
+      ]
+    },
+    {
+      "text": "#### Scenario: Выбор шрифта",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Typography.swift#Font"
+      ]
+    }
+  ],
+  "none": [
+    {
+      "none": "ChakChakNoris.swiftpm/FontResources/FontBundle.swift",
+      "note": "Ресурс шрифта или лицензия; отдельного поведения нет"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Medium.ttf",
+      "note": "Ресурс шрифта или лицензия; отдельного поведения нет"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Regular.ttf",
+      "note": "Ресурс шрифта или лицензия; отдельного поведения нет"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Medium.ttf",
+      "note": "Ресурс шрифта или лицензия; отдельного поведения нет"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Regular.ttf",
+      "note": "Ресурс шрифта или лицензия; отдельного поведения нет"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-OFL.txt",
+      "note": "Ресурс шрифта или лицензия; отдельного поведения нет"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-OFL.txt",
+      "note": "Ресурс шрифта или лицензия; отдельного поведения нет"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Hexagon.swift",
+      "note": "Форма и составные элементы декоративной группы"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/Sources/DesignSystem/Tokens.swift",
+      "note": "Значения оформления и параметры анимации"
+    }
+  ],
+  "carried": []
+}

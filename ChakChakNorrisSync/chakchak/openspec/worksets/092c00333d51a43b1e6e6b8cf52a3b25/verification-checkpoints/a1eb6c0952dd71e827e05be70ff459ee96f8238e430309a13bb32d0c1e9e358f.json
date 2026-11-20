@@ -1,0 +1,18 @@
+{
+  "dispatch": "8732ed5afe61c840c27bf34265c62e6cb519fa27cf8a251114b9606b3623856e",
+  "document": "6182d4256d25305915d543c2f880fb77b68d2a6b430bde7c11e9eaad4e400b73",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [],
+    "noBehavior": [],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/RatingStars.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Reviews/ReviewsView.swift",
+      "ChakChakNoris.swiftpm/Sources/Models/Review.swift",
+      "ChakChakNoris.swiftpm/Sources/Services/ReviewService.swift",
+      "ChakChakNoris.swiftpm/Tests/ReviewServiceTests.swift"
+    ],
+    "remaining": "Завершить итоговую сверку сценариев, полноты поведения и размещения файлов по прочитанным исходникам."
+  }
+}

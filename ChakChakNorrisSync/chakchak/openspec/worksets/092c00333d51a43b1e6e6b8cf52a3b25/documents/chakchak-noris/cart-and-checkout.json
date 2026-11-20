@@ -1,0 +1,20 @@
+{
+  "workset": "092c00333d51a43b1e6e6b8cf52a3b25",
+  "unit": "chakchak-noris/cart-and-checkout",
+  "documents": [
+    {
+      "path": "openspec/specs/chakchak-noris/cart-and-checkout/spec.md",
+      "sum": "bf7bf3784cb703f5ad039f7179409a41a567334c9a142b5d7a131ce7cf4a421d"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "openspec/specs/chakchak-noris/cart-and-checkout/trace.jsonl",
+      "sum": "8eae47033d132472383857c217db9f28494732e6e968f6b5eeb0fae91f13b886"
+    }
+  ],
+  "inputFingerprint": "a291d060c81154a490b35f4887fdb063716e6299d2eb66b0f17ba651ff79c453",
+  "documentFingerprint": "c9c718740c8066a313e240981cfa72b984f2b9ad3252765ef94ed48c87f1e622",
+  "evidenceFingerprint": "aa75bd87ace8bbbe62b3ca8a96519076dc1f8b7fe4d99ba9ef6f7a5eb62f0c42",
+  "rewritten": true
+}

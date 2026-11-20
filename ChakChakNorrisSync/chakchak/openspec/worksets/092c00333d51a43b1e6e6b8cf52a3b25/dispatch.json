@@ -1,0 +1,23 @@
+{
+  "work": {
+    "workset": "092c00333d51a43b1e6e6b8cf52a3b25",
+    "units": [
+      "chakchak-noris/cart-and-checkout",
+      "chakchak-noris/interface-helpers",
+      "chakchak-noris/menu",
+      "chakchak-noris/pastry-reviews",
+      "chakchak-noris/sign-in"
+    ],
+    "path": "chakchak/openspec/layout",
+    "language": "Русский",
+    "inputFingerprint": "b3c3438a5114af0c02c76721a6e6839b4571308183bf5682f1650df1add072b5"
+  },
+  "feedback": {
+    "chakchak-noris/cart-and-checkout": "b7a060d266b8a94142fb88a77cd822703adb6b0ab3edc5726a6140744def0ff6",
+    "chakchak-noris/interface-helpers": "2f3d9e0146dcfa8c91dd0c159f6b0cf06f4408e6873117f89f5a904ae31a1480",
+    "chakchak-noris/menu": "336aeab1da114f78e3af00a42e62384d06456b9747ee5290db9d4f1f0bca697b",
+    "chakchak-noris/pastry-reviews": "43d92b3e0928eefa9dfa32696adc69ee7eb0c72c759a01b6aa60d112adb5d919",
+    "chakchak-noris/sign-in": "4c49fa1b220bff46b15370da0e65c9af90c594c70947b106ba93c89a43c5107c"
+  },
+  "id": "d40c627f184842311204288d5fc1767a38eb78a62a03cfe6b327ab0a5e7068a4"
+}

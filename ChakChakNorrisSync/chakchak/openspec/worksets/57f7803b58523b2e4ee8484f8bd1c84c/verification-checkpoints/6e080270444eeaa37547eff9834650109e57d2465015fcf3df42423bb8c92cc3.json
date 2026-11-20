@@ -1,0 +1,86 @@
+{
+  "dispatch": "dbfd1485d904e070ae8ab3b3034a5d77eaf13f3d1745ac15e8b8d4e7350b87e9",
+  "document": "fc8b8ae7bba645d8693a9a5e9ebd754e7c100160c9fbe4371485217c28d07da9",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [],
+    "noBehavior": [
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/FontBundle.swift"
+        },
+        "reason": "Файл предоставляет доступ к пакету ресурсов шрифтов; самостоятельного поведения интерфейса не содержит."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Medium.ttf"
+        },
+        "reason": "Файл содержит данные шрифта, а не самостоятельную логику приложения."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-OFL.txt"
+        },
+        "reason": "Файл содержит текст лицензии шрифта, а не поведение приложения."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Regular.ttf"
+        },
+        "reason": "Файл содержит данные шрифта, а не самостоятельную логику приложения."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Medium.ttf"
+        },
+        "reason": "Файл содержит данные шрифта, а не самостоятельную логику приложения."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-OFL.txt"
+        },
+        "reason": "Файл содержит текст лицензии шрифта, а не поведение приложения."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Regular.ttf"
+        },
+        "reason": "Файл содержит данные шрифта, а не самостоятельную логику приложения."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Hexagon.swift"
+        },
+        "reason": "Файл задаёт геометрию и оформление ячейки сот, используемой общей декоративной группой; самостоятельного пользовательского сценария не содержит."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Tokens.swift"
+        },
+        "reason": "Файл определяет константы оформления, размеры и вспомогательное преобразование цвета; самостоятельного пользовательского сценария не содержит."
+      }
+    ],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/FontResources/FontBundle.swift",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Medium.ttf",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-OFL.txt",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Regular.ttf",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Medium.ttf",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-OFL.txt",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Regular.ttf",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Chip.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Hexagon.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/HiveCluster.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/PastryPhoto.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/RatingStars.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/StatusText.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Tokens.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Typography.swift"
+    ],
+    "remaining": "Завершить независимую проверку и подтвердить итоговые суждения после сохранения промежуточного результата."
+  }
+}

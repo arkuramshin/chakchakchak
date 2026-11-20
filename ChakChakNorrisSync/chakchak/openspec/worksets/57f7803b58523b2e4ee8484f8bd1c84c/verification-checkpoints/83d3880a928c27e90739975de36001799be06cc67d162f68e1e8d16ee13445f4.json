@@ -1,0 +1,25 @@
+{
+  "dispatch": "5ac585cbc672c06d7374ba844bc1737c098b085f040085018a52bf856ae21c2b",
+  "document": "518ba045cfb419d20e84d6d6d8a9227ea12daa97d8ae66a8de9fbfe0d478b85d",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [
+      {
+        "id": "segmented-picker",
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/LanguagePicker.swift",
+          "declaration": "LanguagePicker"
+        },
+        "kind": "omission",
+        "reason": "#### Scenario: Доступные языки не описывает, что варианты представлены сегментированным переключателем."
+      }
+    ],
+    "noBehavior": [],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/LanguagePicker.swift",
+      "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift"
+    ],
+    "remaining": "Завершить итоговую оценку сценариев и результата проверки."
+  }
+}

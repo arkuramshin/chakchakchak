@@ -1,0 +1,20 @@
+{
+  "workset": "57f7803b58523b2e4ee8484f8bd1c84c",
+  "unit": "chakchak-noris/interface-helpers",
+  "documents": [
+    {
+      "path": "openspec/specs/chakchak-noris/interface-helpers/spec.md",
+      "sum": "886be026a2d5230e79453392822837de2c6ea69078acbe9e43b0c5bb64e7da42"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "openspec/specs/chakchak-noris/interface-helpers/trace.jsonl",
+      "sum": "cae374374d04252dbac575fd8632fe111ca1a7e23d64e69ee44da6774f4a810b"
+    }
+  ],
+  "inputFingerprint": "3c31187bd6b5e48adc25504bb4fb28fde844c5a9180b04a56690742abb9b1c09",
+  "documentFingerprint": "d36e0865f3c2235bdd280d76f14a907e6637be6d84027b08caba8995bb3c6b6a",
+  "evidenceFingerprint": "a3ccfbb4924fc34ce666d961591cbeb0f8683c53b1eda70c3949d5d488c3890e",
+  "rewritten": true
+}

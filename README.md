@@ -9,3 +9,5 @@ Download the Mac Silicon `.zip` from Releases and unpack it. Drag `ChakChak.app`
 ## Example
 
 `ChakChakNorris/` is an example: a tiny app (`ChakChakNoris.swiftpm`, Swift Playgrounds app source) with its `chakchak/` and `openspec/` folders as ChakChak leaves them.
+
+`ChakChakNorrisSync/` is the same app after a full Sync: its `chakchak/` and `openspec/` folders hold the specs, bindings and baseline ChakChak publishes.

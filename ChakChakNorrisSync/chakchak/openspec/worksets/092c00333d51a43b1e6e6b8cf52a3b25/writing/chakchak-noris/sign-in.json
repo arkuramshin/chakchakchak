@@ -1,0 +1,194 @@
+{
+  "input": "08811e8e1dc4fe63915deb87f90e419242983a9894bcade111c8d96f4fb82bf4",
+  "began": "cbdfa33371e70cd63173a18ea280bc30b0b8e44771df17ac4917c9699ebf15f8",
+  "parts": [
+    1,
+    2
+  ],
+  "session": 2,
+  "cites": [
+    {
+      "text": "#### Scenario: Запуск приложения",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/App/ChakChakNorisApp.swift#ChakChakNorisApp",
+        "ChakChakNoris.swiftpm/Sources/App/SplashView.swift#SplashView",
+        "ChakChakNoris.swiftpm/Sources/App/RootView.swift#RootView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Гость вошёл",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/App/RootView.swift#MainTabView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Экран входа",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/LoginView.swift#LoginView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Верные данные",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#signIn",
+        "ChakChakNoris.swiftpm/Tests/AuthServiceTests.swift#testSignInWithRightPassword"
+      ]
+    },
+    {
+      "text": "#### Scenario: Неверный формат почты при входе",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#isValid",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#signIn"
+      ]
+    },
+    {
+      "text": "#### Scenario: Дополнительный разделитель в адресе",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#isValid",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#signIn"
+      ]
+    },
+    {
+      "text": "#### Scenario: Неизвестная учётная запись",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#signIn",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#AuthError"
+      ]
+    },
+    {
+      "text": "#### Scenario: Неверный пароль",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#signIn",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#AuthError",
+        "ChakChakNoris.swiftpm/Tests/AuthServiceTests.swift#testSignInWithWrongPassword"
+      ]
+    },
+    {
+      "text": "#### Scenario: Открытие восстановления",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/LoginView.swift#LoginView",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#ResetPasswordView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Код запрошен для известной почты",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#requestReset",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#ResetPasswordView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Неверный формат почты при восстановлении",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#requestReset",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#AuthError",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#perform"
+      ]
+    },
+    {
+      "text": "#### Scenario: Неизвестная почта при восстановлении",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#requestReset",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#AuthError",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#perform"
+      ]
+    },
+    {
+      "text": "#### Scenario: Верный код",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#verifyCode",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#checkCode",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#ResetPasswordView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Неверный или использованный код",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#verifyCode",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#AuthError",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#perform"
+      ]
+    },
+    {
+      "text": "#### Scenario: Код не подтверждён",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#updatePassword",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#AuthError"
+      ]
+    },
+    {
+      "text": "#### Scenario: Короткий пароль",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#updatePassword",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#AuthError",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#perform"
+      ]
+    },
+    {
+      "text": "#### Scenario: Пароль обновлён",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#updatePassword",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#savePassword",
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#ResetPasswordView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Перезапуск после смены пароля",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#AuthService",
+        "ChakChakNoris.swiftpm/Sources/App/ChakChakNorisApp.swift#ChakChakNorisApp"
+      ]
+    },
+    {
+      "text": "#### Scenario: Закрытие восстановления",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#ResetPasswordView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Завершение восстановления",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#ResetPasswordView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Ошибка шага восстановления",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift#perform"
+      ]
+    },
+    {
+      "text": "#### Scenario: Просмотр профиля",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Features/Profile/ProfileView.swift#ProfileView"
+      ]
+    },
+    {
+      "text": "#### Scenario: Выход из приложения",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Features/Profile/ProfileView.swift#ProfileView",
+        "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift#signOut",
+        "ChakChakNoris.swiftpm/Sources/App/RootView.swift#RootView"
+      ]
+    }
+  ],
+  "none": [
+    {
+      "none": "ChakChakNoris.swiftpm/Package.swift",
+      "note": "Оформление или данные без самостоятельного поведения"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift",
+      "note": "Оформление или данные без самостоятельного поведения"
+    },
+    {
+      "none": "ChakChakNoris.swiftpm/Sources/Models/User.swift",
+      "note": "Оформление или данные без самостоятельного поведения"
+    },
+    {
+      "none": "README.md",
+      "note": "Описание проекта; самостоятельного поведения программы не содержит"
+    }
+  ],
+  "carried": []
+}

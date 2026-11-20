@@ -1,0 +1,53 @@
+{
+  "input": "ce236825e093545afed81d97d3cf41c29ff42e3ed0e4e6561f3b082b4a04ea1c",
+  "began": "241a9d548c1249a366b8dbd575cf44723f46cd7ce89b4e4fa5ec6fc1b968c1b4",
+  "parts": [
+    1
+  ],
+  "session": 1,
+  "cites": [
+    {
+      "text": "#### Scenario: Доступные языки",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/LanguagePicker.swift#LanguagePicker"
+      ]
+    },
+    {
+      "text": "#### Scenario: Сохранение выбора",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/LanguagePicker.swift#LanguagePicker",
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#AppLanguage.storageKey"
+      ]
+    },
+    {
+      "text": "#### Scenario: Сохранён русский язык",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#AppLanguage.current",
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#AppLanguage.locale",
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#L"
+      ]
+    },
+    {
+      "text": "#### Scenario: Сохранён английский язык",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#AppLanguage.current",
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#AppLanguage.locale",
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#L"
+      ]
+    },
+    {
+      "text": "#### Scenario: Язык не сохранён",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#AppLanguage.current"
+      ]
+    },
+    {
+      "text": "#### Scenario: Сохранённое значение языка не распознано",
+      "code": [
+        "ChakChakNoris.swiftpm/Sources/Models/AppLanguage.swift#AppLanguage.current"
+      ]
+    }
+  ],
+  "none": [],
+  "carried": []
+}

@@ -1,0 +1,50 @@
+{
+  "dispatch": "5ac585cbc672c06d7374ba844bc1737c098b085f040085018a52bf856ae21c2b",
+  "document": "dbe12d3a66d057f4fb082fb3057a87a2a4cb8302f5d5b72ec9407c2452f7a6a3",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [],
+    "noBehavior": [
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Package.swift"
+        },
+        "reason": "Манифест объявляет платформу, продукт, ресурсы и цели сборки; исполняемой логики входа не содержит."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift"
+        },
+        "reason": "Компонент только отображает знак, название и подпись кондитерской, не обрабатывая действия гостя."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Models/User.swift"
+        },
+        "reason": "Модель хранит адрес и имя гостя, не реализуя отдельного поведения."
+      },
+      {
+        "source": {
+          "path": "README.md"
+        },
+        "reason": "README описывает проект и запуск; исполняемого поведения не содержит."
+      }
+    ],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/Package.swift",
+      "ChakChakNoris.swiftpm/Sources/App/ChakChakNorisApp.swift",
+      "ChakChakNoris.swiftpm/Sources/App/RootView.swift",
+      "ChakChakNoris.swiftpm/Sources/App/SplashView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/LoginView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Profile/ProfileView.swift",
+      "ChakChakNoris.swiftpm/Sources/Models/User.swift",
+      "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift",
+      "ChakChakNoris.swiftpm/Tests/AuthServiceTests.swift",
+      "README.md"
+    ],
+    "remaining": "Повторно проверить взаимодействие запросов и подтверждений восстановления и итоговые замечания."
+  }
+}

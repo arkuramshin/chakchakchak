@@ -1,0 +1,78 @@
+{
+  "dispatch": "8732ed5afe61c840c27bf34265c62e6cb519fa27cf8a251114b9606b3623856e",
+  "document": "302783177f048440f14df87a8cc6a9a9c018650459e9a6f0be0979443e427e43",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [],
+    "noBehavior": [
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/FontBundle.swift"
+        },
+        "reason": "Предоставляет доступ к пакету ресурсов; самостоятельного поведения интерфейса не содержит."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Medium.ttf"
+        },
+        "reason": "Файл содержит данные шрифта, а не исполняемое поведение."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-OFL.txt"
+        },
+        "reason": "Файл содержит лицензию шрифта, а не исполняемое поведение."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Regular.ttf"
+        },
+        "reason": "Файл содержит данные шрифта, а не исполняемое поведение."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Medium.ttf"
+        },
+        "reason": "Файл содержит данные шрифта, а не исполняемое поведение."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-OFL.txt"
+        },
+        "reason": "Файл содержит лицензию шрифта, а не исполняемое поведение."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Regular.ttf"
+        },
+        "reason": "Файл содержит данные шрифта, а не исполняемое поведение."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Tokens.swift"
+        },
+        "reason": "Определяет константы оформления и преобразование цвета, но не задаёт самостоятельного сценария интерфейса."
+      }
+    ],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/FontResources/FontBundle.swift",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Medium.ttf",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-OFL.txt",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/Inter-Regular.ttf",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Medium.ttf",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-OFL.txt",
+      "ChakChakNoris.swiftpm/FontResources/Fonts/JetBrainsMono-Regular.ttf",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Chip.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSButton.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/DSTextField.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Hexagon.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/HiveCluster.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/Layout.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/StatusText.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Tokens.swift",
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Typography.swift"
+    ],
+    "remaining": "Завершить итоговую сверку сценариев и сохранённых суждений с исходниками перед подтверждением проверки."
+  }
+}

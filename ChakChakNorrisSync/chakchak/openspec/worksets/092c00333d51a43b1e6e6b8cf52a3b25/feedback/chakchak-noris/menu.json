@@ -1,0 +1,46 @@
+{
+  "revisions": [
+    {
+      "workset": "092c00333d51a43b1e6e6b8cf52a3b25",
+      "id": "description-search-filter-omitted",
+      "kind": "description",
+      "units": [
+        "chakchak-noris/menu"
+      ],
+      "reason": "Исправить или дополнить спецификацию и её подтверждение по исходному коду: MenuStore.visible дополнительно фильтрует изделия по поисковому запросу: после удаления пробелов по краям непустой запрос без учёта регистра ищется в названии или описании на текущем языке и сочетается с выбранной категорией. Поэтому сценарий «Выбраны все изделия» не гарантирует показ всех изделий при непустом запросе.",
+      "evidence": [
+        {
+          "id": "search-filter-omitted",
+          "unit": "chakchak-noris/menu",
+          "source": {
+            "path": "ChakChakNoris.swiftpm/Sources/Services/MenuStore.swift",
+            "declaration": "MenuStore"
+          },
+          "kind": "missing",
+          "reason": "MenuStore.visible дополнительно фильтрует изделия по поисковому запросу: после удаления пробелов по краям непустой запрос без учёта регистра ищется в названии или описании на текущем языке и сочетается с выбранной категорией. Поэтому сценарий «Выбраны все изделия» не гарантирует показ всех изделий при непустом запросе."
+        }
+      ]
+    },
+    {
+      "workset": "092c00333d51a43b1e6e6b8cf52a3b25",
+      "id": "description-default-category",
+      "kind": "description",
+      "units": [
+        "chakchak-noris/menu"
+      ],
+      "reason": "Дополнить спецификацию и подтверждение по исходному коду: MenuStore при создании оставляет category равной nil и query пустым: после первой загрузки по умолчанию показываются изделия всех категорий без ограничения поиском. Это начальное состояние в спецификации не описано.",
+      "evidence": [
+        {
+          "id": "default-category",
+          "unit": "chakchak-noris/menu",
+          "source": {
+            "path": "ChakChakNoris.swiftpm/Sources/Services/MenuStore.swift",
+            "declaration": "MenuStore"
+          },
+          "kind": "omission",
+          "reason": "MenuStore при создании оставляет category равной nil и query пустым: после первой загрузки по умолчанию показываются изделия всех категорий без ограничения поиском. Это начальное состояние в спецификации не описано."
+        }
+      ]
+    }
+  ]
+}

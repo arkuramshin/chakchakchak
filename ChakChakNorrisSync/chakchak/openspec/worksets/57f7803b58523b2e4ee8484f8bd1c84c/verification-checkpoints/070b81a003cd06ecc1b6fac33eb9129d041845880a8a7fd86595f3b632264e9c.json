@@ -1,0 +1,50 @@
+{
+  "dispatch": "dbfd1485d904e070ae8ab3b3034a5d77eaf13f3d1745ac15e8b8d4e7350b87e9",
+  "document": "66d2032c8a5e46ce7722ce605362ee6e0b42373ce81b7f423941e3f7e77ef950",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [],
+    "noBehavior": [
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Package.swift"
+        },
+        "reason": "Манифест задаёт сборку, ресурсы и параметры приложения, самостоятельной логики входа не содержит."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift"
+        },
+        "reason": "BrandHeader отображает знак и название кондитерской, действий или состояния входа не реализует."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Models/User.swift"
+        },
+        "reason": "User содержит только поля имени и адреса гостя без операций."
+      },
+      {
+        "source": {
+          "path": "README.md"
+        },
+        "reason": "README описывает проект и запуск, исполняемой логики не содержит."
+      }
+    ],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/Package.swift",
+      "ChakChakNoris.swiftpm/Sources/App/ChakChakNorisApp.swift",
+      "ChakChakNoris.swiftpm/Sources/App/RootView.swift",
+      "ChakChakNoris.swiftpm/Sources/App/SplashView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/LoginView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Profile/ProfileView.swift",
+      "ChakChakNoris.swiftpm/Sources/Models/User.swift",
+      "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift",
+      "ChakChakNoris.swiftpm/Tests/AuthServiceTests.swift",
+      "README.md"
+    ],
+    "remaining": "Завершить итоговую проверку сопоставления сценариев и утверждений об отсутствии поведения."
+  }
+}

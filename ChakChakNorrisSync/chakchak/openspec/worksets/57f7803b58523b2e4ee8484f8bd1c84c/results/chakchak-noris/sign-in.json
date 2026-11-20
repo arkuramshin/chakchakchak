@@ -1,0 +1,63 @@
+{
+  "workset": "57f7803b58523b2e4ee8484f8bd1c84c",
+  "unit": "chakchak-noris/sign-in",
+  "documents": [
+    {
+      "path": "openspec/specs/chakchak-noris/sign-in/spec.md",
+      "sum": "477f85986744b107676eb7d48e1f1845e6930ff403d60382e9ed52ac4c484700"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "openspec/specs/chakchak-noris/sign-in/trace.jsonl",
+      "sum": "d6645d99c57f1ab83994e32691c5495efc8f9b54697bd9fd67eef9d1dacd7e84"
+    }
+  ],
+  "inputFingerprint": "2c8bf54e7574ed2fa3c8bdad877fe70cf4fcbb05d09117305b3fda6d85897062",
+  "documentFingerprint": "8ba975cb57b4114e8c818beca4b3d4339b45fa710c6cede039f7985b7bbf28aa",
+  "evidenceFingerprint": "bed41ab8c57be298005adbff1147fa38906fbfa06e66e1291f063d2008110fb5",
+  "verified": true,
+  "findings": [],
+  "noBehavior": [
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/Package.swift"
+      },
+      "reason": "Манифест задаёт сборку, ресурсы и параметры приложения, самостоятельной логики входа не содержит.",
+      "verifyingUnit": "chakchak-noris/sign-in",
+      "inputFingerprint": "2c8bf54e7574ed2fa3c8bdad877fe70cf4fcbb05d09117305b3fda6d85897062",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift"
+      },
+      "reason": "BrandHeader отображает знак и название кондитерской, действий или состояния входа не реализует.",
+      "verifyingUnit": "chakchak-noris/sign-in",
+      "inputFingerprint": "2c8bf54e7574ed2fa3c8bdad877fe70cf4fcbb05d09117305b3fda6d85897062",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/Sources/Models/User.swift"
+      },
+      "reason": "User содержит только поля имени и адреса гостя без операций.",
+      "verifyingUnit": "chakchak-noris/sign-in",
+      "inputFingerprint": "2c8bf54e7574ed2fa3c8bdad877fe70cf4fcbb05d09117305b3fda6d85897062",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "README.md"
+      },
+      "reason": "README описывает проект и запуск, исполняемой логики не содержит.",
+      "verifyingUnit": "chakchak-noris/sign-in",
+      "inputFingerprint": "2c8bf54e7574ed2fa3c8bdad877fe70cf4fcbb05d09117305b3fda6d85897062",
+      "verified": true
+    }
+  ],
+  "notDescribed": {
+    "bodies": 7,
+    "files": 2
+  }
+}

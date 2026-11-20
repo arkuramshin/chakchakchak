@@ -1,0 +1,46 @@
+{
+  "workset": "57f7803b58523b2e4ee8484f8bd1c84c",
+  "unit": "chakchak-noris/menu",
+  "documents": [
+    {
+      "path": "openspec/specs/chakchak-noris/menu/spec.md",
+      "sum": "ca394f609d56fc7c43c02b375f329fb6dd809c63ae38b886082ea834e9e01ec4"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "openspec/specs/chakchak-noris/menu/trace.jsonl",
+      "sum": "922d02a0dc9b434b6c9d192a349fc1860a45e246d1bec91659bf53da0e7ab539"
+    }
+  ],
+  "inputFingerprint": "d792114a65b59c0da1af27e089a7da13cc21afbf0949674f6c6ca38b70ad7223",
+  "documentFingerprint": "e0cc962deecb483c3ba94f93f690df886789283687b3d59fe7bcf2f4379bb4b0",
+  "evidenceFingerprint": "88d777d0c9bd092edaf047ef8a5b1675c57543a6f963df9ae6155af0dc958fa3",
+  "verified": true,
+  "findings": [],
+  "noBehavior": [
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/Sources/Services/MenuStore.swift",
+        "declaration": "class_declaration:MenuStore/function_declaration:pastry(id:Pastry.ID)"
+      },
+      "reason": "Метод ищет изделие по идентификатору в загруженном списке, но в исходном коде приложения вызовов этого метода нет; самостоятельного поведения для гостя он не создаёт.",
+      "verifyingUnit": "chakchak-noris/menu",
+      "inputFingerprint": "d792114a65b59c0da1af27e089a7da13cc21afbf0949674f6c6ca38b70ad7223",
+      "verified": true
+    },
+    {
+      "source": {
+        "path": "ChakChakNoris.swiftpm/Tests/MenuStoreTests.swift"
+      },
+      "reason": "Файл содержит тесты загрузки, фильтрации, поиска, наличия категорий и уникальности идентификаторов; сами тесты не добавляют поведения приложения.",
+      "verifyingUnit": "chakchak-noris/menu",
+      "inputFingerprint": "d792114a65b59c0da1af27e089a7da13cc21afbf0949674f6c6ca38b70ad7223",
+      "verified": true
+    }
+  ],
+  "notDescribed": {
+    "bodies": 8,
+    "files": 3
+  }
+}

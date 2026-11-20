@@ -1,0 +1,77 @@
+{
+  "dispatch": "ee91307fb620a25218b880f6c94d7e01863098e8347f01debad16fffdf4f6d14",
+  "document": "290baff0c09f30c3619cb313fb9d6bb2979e3c57f7cad5e0601cc2372ebfe937",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [
+      {
+        "id": "email-split",
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift",
+          "declaration": "isValid"
+        },
+        "kind": "false",
+        "reason": "#### Scenario: Неверный формат почты при входе: split(separator:) отбрасывает пустые части, поэтому адрес @guest@chakchaknoris.app проходит проверку формата, хотя содержит два символа @."
+      },
+      {
+        "id": "tab-selection",
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/App/RootView.swift",
+          "declaration": "MainTabView"
+        },
+        "kind": "false",
+        "reason": "#### Scenario: Гость вошёл: выбранная вкладка хранится в @SceneStorage и может сохраниться после выхода и повторного входа; «Меню» является значением по умолчанию, а не гарантированным выбором при каждом входе."
+      },
+      {
+        "id": "memory-only",
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift"
+        },
+        "kind": "omission",
+        "reason": "AuthService хранит учётные записи и изменённые пароли только в памяти; после перезапуска приложения восстанавливается исходный демонстрационный пароль. Код восстановления показывается в приложении и реальная отправка письма не выполняется."
+      }
+    ],
+    "noBehavior": [
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Package.swift"
+        },
+        "reason": "Манифест задаёт продукт, платформы и ресурсы пакета; самостоятельных действий приложения не реализует."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift"
+        },
+        "reason": "BrandHeader только отображает знак, название и подпись кондитерской."
+      },
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Models/User.swift"
+        },
+        "reason": "User содержит поля email и name без операций над ними."
+      },
+      {
+        "source": {
+          "path": "README.md"
+        },
+        "reason": "README описывает проект и запуск, но не реализует поведение приложения."
+      }
+    ],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/Package.swift",
+      "ChakChakNoris.swiftpm/Sources/App/ChakChakNorisApp.swift",
+      "ChakChakNoris.swiftpm/Sources/App/RootView.swift",
+      "ChakChakNoris.swiftpm/Sources/App/SplashView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/BrandHeader.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/LoginView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Auth/ResetPasswordView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Profile/ProfileView.swift",
+      "ChakChakNoris.swiftpm/Sources/Models/User.swift",
+      "ChakChakNoris.swiftpm/Sources/Services/AuthService.swift",
+      "ChakChakNoris.swiftpm/Tests/AuthServiceTests.swift",
+      "README.md"
+    ],
+    "remaining": "Завершить независимую проверку выводов и представить окончательный вердикт в следующем сеансе."
+  }
+}

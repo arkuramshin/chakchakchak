@@ -1,0 +1,50 @@
+{
+  "dispatch": "8732ed5afe61c840c27bf34265c62e6cb519fa27cf8a251114b9606b3623856e",
+  "document": "da33b2d1d154891258f767f81df92e604c1264a1d305a63b9ab6b3fa10faa2ad",
+  "review": {
+    "verified": false,
+    "formatChecked": true,
+    "findings": [
+      {
+        "id": "default-category",
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/Services/MenuStore.swift",
+          "declaration": "MenuStore"
+        },
+        "kind": "omission",
+        "reason": "MenuStore при создании оставляет category равной nil и query пустым: после первой загрузки по умолчанию показываются изделия всех категорий без ограничения поиском. Это начальное состояние в спецификации не описано."
+      },
+      {
+        "id": "photo-placement",
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/PastryPhoto.swift"
+        },
+        "kind": "placement",
+        "reason": "PastryPhoto — общий компонент оформления фотографии изделия с загрузкой изображения и фоном при его отсутствии; он используется и карточкой меню, и экраном корзины, а расположен в DesignSystem/Components.",
+        "placement": {
+          "existingUnit": "chakchak-noris/interface-helpers"
+        }
+      }
+    ],
+    "noBehavior": [
+      {
+        "source": {
+          "path": "ChakChakNoris.swiftpm/Tests/MenuStoreTests.swift"
+        },
+        "reason": "Файл содержит только тесты загрузки, фильтрации и целостности встроенного меню и не реализует самостоятельное поведение приложения."
+      }
+    ],
+    "reviewed": [
+      "ChakChakNoris.swiftpm/Sources/DesignSystem/Components/PastryPhoto.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Menu/CategoryBar.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Menu/MenuView.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Menu/PastryCard.swift",
+      "ChakChakNoris.swiftpm/Sources/Features/Menu/PastryDetailView.swift",
+      "ChakChakNoris.swiftpm/Sources/MockData/MockMenu.swift",
+      "ChakChakNoris.swiftpm/Sources/Models/Pastry.swift",
+      "ChakChakNoris.swiftpm/Sources/Services/MenuStore.swift",
+      "ChakChakNoris.swiftpm/Tests/MenuStoreTests.swift"
+    ],
+    "remaining": "Завершить проверку и подтвердить итоговые выводы по прочитанным источникам."
+  }
+}
