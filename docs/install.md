@@ -12,6 +12,16 @@ ChakChak is a desktop application for macOS, Linux and Windows. This page covers
 - macOS 13 or later.
 - Apple silicon (M1 and later) or Intel.
 
+### Linux
+
+- x86-64, glibc 2.34 or later (for example Ubuntu 22.04 or RHEL 9).
+- A web browser and `xdg-open`.
+
+### Windows
+
+- 64-bit Windows.
+- A web browser.
+
 ## Install on macOS
 
 ### 1. Download
@@ -45,6 +55,34 @@ The two checksums must be the same. Use `macos-amd64` for the Intel archive.
 
 Do not run the app from the folder you unpacked it in. macOS can run it from a temporary copy, and then updates cannot be installed.
 
+## Install on Linux
+
+1. Open the [releases page](https://github.com/arkuramshin/chakchakchak/releases) and download the archive labelled **Linux (x86-64)**: `chakchak-<version>-linux-amd64.tar.gz`.
+2. To check it, download `SHA256SUMS` too and compare the two checksums:
+
+   ```sh
+   sha256sum chakchak-<version>-linux-amd64.tar.gz
+   grep linux-amd64 SHA256SUMS
+   ```
+
+3. Unpack it into a folder of your own:
+
+   ```sh
+   mkdir -p ~/.local/opt
+   tar -xzf chakchak-<version>-linux-amd64.tar.gz -C ~/.local/opt
+   ```
+
+4. Add the unpacked folder to your `PATH`. Keep its files together.
+5. Run `chakchak` in a repository folder. ChakChak opens in your browser.
+
+## Install on Windows
+
+1. Open the [releases page](https://github.com/arkuramshin/chakchakchak/releases) and download the archive for Windows.
+2. To check it, download `SHA256SUMS` too. In PowerShell, compare its line for the archive with the output of `Get-FileHash <archive>`.
+3. Unpack the archive into a folder you can write to. Keep its files together.
+4. Add that folder to your `PATH`.
+5. Run `chakchak` in a repository folder. ChakChak opens in your browser.
+
 ## The `chakchak` terminal command
 
 On macOS, when `ChakChak.app` starts, it makes a link named `chakchak` to its program. It tries `/usr/local/bin` first and `~/.local/bin` second, and uses the first folder it can write. If the link already points to this app, it is left as it is. If a link points to another copy of the app, it is replaced.
@@ -60,6 +98,8 @@ If a file of yours already has the name `chakchak` in that folder, ChakChak keep
 Double-clicking `ChakChak.app` opens the window with the repository chooser.
 
 ## Update
+
+### macOS
 
 Open **Settings**. The **About** section shows your **Version**. The **Updates** section has these controls:
 
@@ -78,15 +118,19 @@ If an update is refused, your installed version stays as it is. These are the re
 
 To update by hand, install the new version over the old one as in the steps above. Your settings and repositories are kept.
 
+### Linux and Windows
+
+Quit ChakChak, download the new archive and unpack it in place of the old folder. If the folder name changed, change it in your `PATH`. Your settings and repositories are kept.
+
 ## Uninstall
 
 1. Quit ChakChak: open **Settings** and press **Quit** in the **Application** section.
-2. Move `ChakChak.app` to the Trash.
-3. Remove the terminal command. Find it with `command -v chakchak`, then delete that file.
+2. On macOS, move `ChakChak.app` to the Trash. Then remove the terminal command: find it with `command -v chakchak` and delete that file.
+3. On Linux and Windows, delete the unpacked folder and remove it from your `PATH`.
 
 ChakChak leaves these behind. Delete them if you want a clean machine:
 
-- `~/.chakchak/`: your settings, the list of recent repositories, the app logs, feedback that was not delivered, and your own skills and `rules.md`.
+- `.chakchak` in your home folder: your settings, the list of recent repositories, the app logs, feedback that was not delivered, and your own skills and `rules.md`.
 - `chakchak/` at the root of a repository: its pipelines, kit choices and runs. Keep it if your team uses those pipelines. See [Sharing pipelines](sharing.md).
 
 The `openspec/` folder in a repository holds the specifications. It is in the standard OpenSpec format. ChakChak does not remove it.

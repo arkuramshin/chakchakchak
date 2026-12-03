@@ -25,6 +25,18 @@ ChakChak is a desktop application for macOS, Linux and Windows.
 2. Unpack it and move `ChakChak.app` to the Applications folder.
 3. Open `ChakChak.app` from there.
 
+### Linux
+
+1. Download the **Linux (x86-64)** archive from [Releases](https://github.com/arkuramshin/chakchakchak/releases).
+2. Unpack it and add the unpacked folder to your `PATH`.
+3. Run `chakchak` in a repository folder.
+
+### Windows
+
+1. Download the Windows archive from [Releases](https://github.com/arkuramshin/chakchakchak/releases).
+2. Unpack it and add the unpacked folder to your `PATH`.
+3. Run `chakchak` in a repository folder.
+
 Requirements, checksums, the `chakchak` terminal command, update and uninstall: [Install](docs/install.md).
 
 ## First run
