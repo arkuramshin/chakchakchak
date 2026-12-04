@@ -1,21 +1,40 @@
 # ChakChak
 
-ChakChak runs development work as a pipeline of steps. At each step a program or your installed agent CLI does one piece of work and passes its result to the next step. You can build a pipeline for yourself or share it with your team.
+**ChakChak is a workflow builder.**
 
-ChakChak is a desktop application for macOS, Linux and Windows.
+macOS, Linux and Windows. Client-server deployment is possible.
 
 ![ChakChak: a pipeline running step by step](media/main.webp)
 
 ## What it does
 
-- **Steps.** A step is a skill for your agent, a command, or a group of steps. Groups can hold groups.
-- **Parallel work.** Steps that do not depend on each other run at the same time.
-- **Constructor.** You build a pipeline from steps and see how they connect.
-- **Control.** You confirm a step's result, run the step again, or let ChakChak continue by itself. Questions always wait for you.
-- **Journal.** Each step keeps its messages, commands, file changes and questions.
-- **Distilling.** A conversation with the agent can be turned into steps you use again.
-- **Teams.** Pipelines are files in the repository. Colleagues get them through git and can run and change them.
-- **Kits.** A kit adds ready-made pipelines for one field. The OpenSpec Kit is built in.
+- You set a sequence of steps for yourself or for your team. Each step is one action of a program or AI.
+- ChakChak algorithms track the dependencies between steps and run independent steps in parallel.
+- You share a ready process with colleagues, and they use and improve it. This is how the team gets a shared library of processes.
+- When you are on vacation, colleagues continue your work with your process. A newcomer goes through your process step by step and gets up to speed faster.
+- You see the timing of each step, errors and extra steps, not only in your own processes but in your colleagues' processes too.
+- You compare your process with your colleagues' processes. Statistics show which way is faster and more reliable.
+- In ChakChak you can distill your skills. They become a company asset, open to further optimization.
+- Your processes and your colleagues' processes make up department processes, and department processes make up the processes of the whole company.
+- In the visual editor you build a pipeline of any scale and any depth of nesting, and the overall diagram stays simple and clear.
+
+## Kits
+
+For any field you can add a **Kit, a set of processes and tools**: accounting, purchasing, sales, marketing, HR and any other.
+
+For example, the **OpenSpec Kit** is a built-in set for the full cycle of spec-driven development (SDD). Specifications use the standard [OpenSpec](https://github.com/Fission-AI/OpenSpec) format.
+
+- From the code of an existing project you can generate high-quality master specs.
+- If you already have master specs, you can link them to the code and see where the implementation differs from the description.
+- Vanilla OpenSpec schemas can be modified, and skills, MCP servers and shell commands can be attached to any step.
+- For each task, a script picks examples from the codebase and the skills it needs.
+- Specifications are stored in the standard OpenSpec format. You can keep working with them without ChakChak.
+- Deep coding (the killer feature and my pride :D)
+- Clear harness
+- A handy editor with chat.
+- Real-time sync of code and specs.
+
+Details and videos: [OpenSpec Kit](docs/openspec-kit.md).
 
 ## Install
 
@@ -51,17 +70,6 @@ You need an agent CLI that is installed and signed in. ChakChak finds Claude Cod
 A new run continues by itself: **Auto-continue** is on and confirms each result for you. Switch it off on a step or on the run to check results yourself. Then press **Next** to accept a result or **Restart** to run the step again.
 
 More: [Pipelines](docs/pipelines.md). If the agent is not found or not signed in: [Troubleshooting](docs/troubleshooting.md).
-
-## OpenSpec Kit
-
-The OpenSpec Kit is a set of pipelines for spec-driven development. Specifications use the standard [OpenSpec](https://github.com/Fission-AI/OpenSpec) format and stay usable without ChakChak.
-
-- `sync` writes specifications from the code of a repository and updates them later.
-- `connect` links specifications you already have to the code and shows where the two disagree.
-- `change` and `jira-change` carry a request to changed code.
-- `bug-fix` and `jira-bug` reproduce a bug, fix it and check the fix.
-
-Details and videos: [OpenSpec Kit](docs/openspec-kit.md).
 
 ## Documentation
 
