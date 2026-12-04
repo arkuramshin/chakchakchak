@@ -80,3 +80,4 @@ More: [Pipelines](docs/pipelines.md). If the agent is not found or not signed in
 | [OpenSpec Kit](docs/openspec-kit.md) | Turning the kit on or off, its six pipelines, the files they write |
 | [Sharing pipelines](docs/sharing.md) | Team pipelines, copying, import, export, what to commit |
 | [Troubleshooting](docs/troubleshooting.md) | Agent sign-in, MCP servers, failed steps, logs, feedback and what it sends |
+| [Security](SECURITY.md) | What the app does and does not do with the network, credentials and data; release signing |
