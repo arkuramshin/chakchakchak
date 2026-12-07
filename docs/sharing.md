@@ -26,7 +26,7 @@ The `chakchak/` folder is not part of your source code. Scopes and source select
 These live in your home folder, in `~/.chakchak/`, or in the app. They are never part of a repository:
 
 - App settings, including the list of recent repositories.
-- Logs of the app and the feedback queue.
+- Application logs.
 - Your personal skills in `~/.chakchak/skills/` and your personal rules in `~/.chakchak/rules.md`. A step reads your personal rules first, then the project's rules, if both exist.
 - The skills of your agent CLI. A step can use them, but they stay with the agent CLI.
 - Your choices at **Start**: the MCP server and the skill you bind to a pipeline, and the text you type into its parameters. They are saved with the run, and runs are not shared.

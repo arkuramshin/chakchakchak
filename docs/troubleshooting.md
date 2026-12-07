@@ -9,7 +9,6 @@ Each section starts with what you see in ChakChak and then says what to do.
 - [macOS blocks a folder](#macos-blocks-a-folder)
 - [A repository is locked](#a-repository-is-locked)
 - [Where the logs are](#where-the-logs-are)
-- [Send feedback](#send-feedback)
 
 ## The agent is not found or not signed in
 
@@ -133,51 +132,4 @@ All logs are plain text files. Secrets are masked before they are written.
 - Model call texts that ChakChak kept stand in a `calls/` folder next to the journal that refers to them.
 - A finished run may be reduced to a short record. Its step journal then shows "Details of this run were removed after it ended."
 
-The Feedback form below builds a cleaned report from these journals.
-
-## Send feedback
-
-**Feedback** in the top bar opens the feedback form. It sends a report to the developer.
-
-### Steps
-
-1. Open **Feedback**.
-2. Write in the **Comment** field what you did and what you saw. The comment is required when no logs are attached.
-3. Leave **Attach logs** on to add logs, or turn it off to send only the comment.
-4. Under **What to include**, tick the parts you want:
-   - **Environment: version, system, agent and model**
-   - **Errors and warnings**
-   - **Session timeline**
-   - **Model call details (requests and responses excluded)**
-5. Read **Logs to send**. It shows the exact text that will be sent.
-6. Press **Send**. **Sent** appears beside the button.
-
-If you change a choice after sending, the **Sent** mark goes away.
-
-### What is collected
-
-- Your comment, at most 4,000 characters.
-- If logs are attached, the text of the chosen parts for this launch of ChakChak. The Session timeline lists journal events without noise. Model call details list step, outcome, duration and tokens, and the command line with secrets masked.
-- The ChakChak version, and the operating system and processor type.
-
-The text of your requests to the model and of its answers is not included. Neither are the texts of a program's output, and the contents of your files. Where the journal holds such texts, only their size is written.
-
-Before sending, ChakChak removes secrets, email addresses, your home folder, the repository's folder path, your system user name and your Git name and email. They are replaced by placeholders. Your comment goes through the same cleaning. Of the repository only the folder name is written.
-
-A report longer than about 200 KB keeps its start and its latest events; the middle is dropped and a note says how much.
-
-### Where it goes
-
-ChakChak sends the comment and the report over HTTPS to its feedback server at `chakchak-feedback.chakchak.workers.dev`. The server forwards them by e-mail to the developer. It does not store them.
-
-A long report goes as several requests, so it may arrive in several e-mails.
-
-If the network refuses a part, ChakChak keeps it in `~/.chakchak/feedback-queue` and tries again every minute while ChakChak is running. At most 40 parts wait there. The oldest are dropped first.
-
-### If Send is off
-
-"Sending is not available in this build." The build has no feedback server set, so **Send** is disabled.
-
-### If nothing was sent
-
-"The previous preview is no longer available. Nothing was sent." ChakChak restarted after the preview was shown. Review the current preview and press **Send** again.
+In Finder, press **Shift-Command-G**, enter `~/.chakchak/runtime/logs/` and open `journal.log` in a text editor.

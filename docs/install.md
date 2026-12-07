@@ -130,7 +130,7 @@ Quit ChakChak, download the new archive and unpack it in place of the old folder
 
 ChakChak leaves these behind. Delete them if you want a clean machine:
 
-- `.chakchak` in your home folder: your settings, the list of recent repositories, the app logs, feedback that was not delivered, and your own skills and `rules.md`.
+- `.chakchak` in your home folder: your settings, the list of recent repositories, the app logs, and your own skills and `rules.md`.
 - `chakchak/` at the root of a repository: its pipelines, kit choices and runs. Keep it if your team uses those pipelines. See [Sharing pipelines](sharing.md).
 
 The `openspec/` folder in a repository holds the specifications. It is in the standard OpenSpec format. ChakChak does not remove it.
